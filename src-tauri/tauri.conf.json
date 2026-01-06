@@ -51,13 +51,14 @@
     "windows": [
       {
         "fullscreen": false,
-        "height": 600,
+        "maximized": true,
+        "height": 1200,
         "resizable": true,
         "center": true,
         "title": "Marker",
         "hiddenTitle": false,
         "titleBarStyle": "Transparent",
-        "width": 800,
+        "width": 1600,
         "minWidth": 800,
         "minHeight": 400,
         "dragDropEnabled": false
